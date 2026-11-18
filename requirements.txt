@@ -41,6 +41,7 @@ nest-asyncio2==1.7.2
 networkx==3.7
 nltk==3.10.4
 numpy==2.5.3
+opencv-python==5.1.0.95
 packaging==26.3
 pandas==3.0.6
 parso==0.8.7
